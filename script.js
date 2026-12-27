@@ -44,7 +44,7 @@ window.CONFIG = CONFIG;
         lang: storedLang,
         tab: 'catalogos',
         type: 'all',
-        sort: 'recommended',
+        sort: 'name',
         q: ''
     };
 
@@ -129,7 +129,7 @@ window.CONFIG = CONFIG;
 
     function resetAll() {
         st.type = 'all';
-        st.sort = 'recommended';
+        st.sort = 'name';
         st.q = '';
         const filterInput = document.getElementById('srcFilterInput');
         if (filterInput) filterInput.value = '';
