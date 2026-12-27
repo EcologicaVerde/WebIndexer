@@ -278,7 +278,7 @@ window.CONFIG = CONFIG;
         applyLang();
     });
 
-    ECO_V4.mountKazumiHero(document.getElementById('kazumiHeroMount'), {
+    ECO_V4.mountHeroSpotlight(document.getElementById('heroSpotlightMount'), {
         getLang: () => st.lang,
         getCatalogHref: (id) => ECO.getCatalogHref(id)
     }).then(ctrl => { heroCtrl = ctrl; });
